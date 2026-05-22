@@ -1,0 +1,28 @@
+Variable-Wind Plume Run Summary
+Generated: 2026-05-22T07:46:25
+
+Random seed: 20260519
+Domain: x = -500 to 3500 m, y = -1500 to 1500 m
+Source: (0, 0)
+Release mode: continuous source release
+Particle release rate: 150 particles every 5.0 s
+Total released particles: 27000
+Source injection spread: 18.0 m standard deviation
+Timestep: 5.0 s
+Total simulation time: 15 min
+Snapshot times: 2, 5, 10, 15 min
+Diffusion coefficient K: 24.0 m^2/s
+Stochastic velocity perturbation: Gaussian perturbation with 0.16 m/s standard deviation each timestep
+Density normalization method: Global 99.2nd-percentile normalization across all panels, followed by power-law display scaling with gamma = 0.48
+
+Prescribed wind field:
+Base flow: eastward mean flow with broad sinusoidal crosswind variability.
+Downrange vortex / eddy: center = (1850, 330) m, radius = 560 m, angular speed = 0.0027 1/s.
+Additional shear zone: mild downrange tanh crosswind shear centered near x = 2450 m.
+u(x, y) includes 2.85 m/s eastward flow, weak y-dependent sinusoidal variability, local vortex slowdown, and swirl u component.
+v(x, y) includes broad x/y sinusoidal variability, the local swirl v component, and mild downrange shear.
+
+Generated outputs:
+- figures/synthetic_variable_wind_plume_four_frame.png
+- figures/synthetic_variable_wind_plume_four_frame.pdf
+
